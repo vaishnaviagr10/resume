@@ -1,59 +1,75 @@
-/* 1. Fonts: Importing Google Fonts for better typography */
-@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Roboto:wght@300;400;700&display=swap');
+/* 1. Fonts: 'Lora' for prestigious headings, 'Inter' for clean, modern body text */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap');
 
 /* 2. Color Palette & Element Selectors */
 body {
-    font-family: 'Roboto', sans-serif;
-    background-color: #f4f7f6; /* Soft light gray background */
-    color: #333333; /* Dark gray text for readability */
+    font-family: 'Inter', sans-serif;
+    background-color: #f9fafb; /* Extremely light, clean gray background */
+    color: #374151; /* Slate gray for highly readable text */
     margin: 0;
     padding: 0;
     line-height: 1.6;
 }
 
 h1, h2, h3 {
-    font-family: 'Merriweather', serif; /* Serif font for headings */
-    color: #2c3e50; /* Dark navy blue for contrast */
+    font-family: 'Lora', serif; 
+    color: #111827; /* Near black for strong contrast */
 }
 
-/* 3. Positioning & ID Selectors: Navigation Bar using Flexbox */
+/* 3. Positioning & ID Selectors: Corporate Navy Navigation Bar */
 #navbar {
-    background-color: #2c3e50;
+    background-color: #1e3a8a; /* Deep corporate navy blue */
     padding: 15px 50px;
-    display: flex; /* Flexbox aligns items horizontally */
-    justify-content: space-between; /* Pushes title to the left, links to the right */
+    display: flex; /* Flexbox aligns the logo and links */
+    justify-content: space-between; 
     align-items: center;
-    position: sticky; /* Keeps the nav at the top when scrolling */
+    position: sticky; /* Keeps it locked at the top of the screen */
     top: 0;
     z-index: 100;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Adds depth below the navbar */
 }
 
 #navbar a {
-    color: #ffffff;
+    color: #e5e7eb; /* Light gray links */
     text-decoration: none;
-    margin-left: 20px;
-    font-weight: bold;
+    margin-left: 25px;
+    font-weight: 600;
+    font-size: 0.95rem;
     transition: color 0.3s ease;
 }
 
 #navbar a:hover {
-    color: #18bc9c; /* Mint green hover effect */
+    color: #60a5fa; /* Bright digital blue when hovered */
 }
 
-/* 4. Class Selectors & Layout: Cards for Experience/Projects */
+/* 4. Class Selectors & Layout: Clean Business Cards */
 .section-container {
-    max-width: 800px;
-    margin: 40px auto; /* Centers the content */
+    max-width: 850px;
+    margin: 50px auto; /* Centers the content block */
     padding: 0 20px;
+}
+
+.section-container h2 {
+    border-bottom: 2px solid #e5e7eb; /* Underlines the section titles */
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    color: #1e3a8a; /* Matches the navbar */
 }
 
 .card {
     background-color: #ffffff;
-    border-radius: 8px; /* Rounded corners */
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Adds depth/shadow */
-    padding: 20px;
+    border-radius: 6px; /* Slightly rounded, modern edges */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Soft, professional shadow */
+    padding: 25px;
     margin-bottom: 20px;
-    border-left: 5px solid #18bc9c; /* Mint green accent line on the left */
+    border-left: 4px solid #2563eb; /* Sharp blue accent line on the left */
+    transition: transform 0.2s ease, box-shadow 0.2s ease; /* Smooth animation setup */
+}
+
+/* Interactive Element: Makes the cards slightly "lift" when you hover over them */
+.card:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
 }
 
 /* 5. Alignment */
